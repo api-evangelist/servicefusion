@@ -66,7 +66,7 @@
 
 Service Fusion is field service management (FSM) software for home-service contractors - HVAC, plumbing, electrical, appliance repair, and similar trades. It covers customer management, estimates, scheduling and dispatch, work orders/jobs, invoicing, payments, inventory, and a technician mobile app, with flat-rate pricing and unlimited users on every plan. Service Fusion exposes an Open API - a REST/JSON interface secured with OAuth 2.0 (base https://api.servicefusion.com/v1, token endpoint https://api.servicefusion.com/oauth/access_token) - that lets developers read and create records for customers, jobs, estimates, invoices, technicians, and related resources. API access is available on the Pro plan; the API is rate limited to roughly 60 requests per minute.
 
-**Areas:** Field Service · Home Services · Contractors · Scheduling · Dispatch · Invoicing
+**Areas:** Field Service Management · Home Services · Contractors · Scheduling · Dispatch · Invoicing
 
 ## Service Fusion on APIs.io
 
@@ -92,7 +92,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Servicefusion Agentic Access](https://apis.io/agentic-access/servicefusion/servicefusion-agentic-access/)
+- [Service Fusion Agentic Access](https://apis.io/agentic-access/servicefusion/servicefusion-agentic-access/)
+
+#### JSON Schema (26)
+
+The data models the API reads and writes.
+
+- [CalendarTask](https://apis.io/schemas/servicefusion/servicefusion-calendar-task/)
+- [CalendarTaskInput](https://apis.io/schemas/servicefusion/servicefusion-calendar-task-input/)
+- [CalendarTaskList](https://apis.io/schemas/servicefusion/servicefusion-calendar-task-list/)
+- [CatalogItem](https://apis.io/schemas/servicefusion/servicefusion-catalog-item/)
+- [CatalogItemInput](https://apis.io/schemas/servicefusion/servicefusion-catalog-item-input/)
+- [CatalogItemList](https://apis.io/schemas/servicefusion/servicefusion-catalog-item-list/)
+- [Contact](https://apis.io/schemas/servicefusion/servicefusion-contact/)
+- [ContactInput](https://apis.io/schemas/servicefusion/servicefusion-contact-input/)
+- [ContactList](https://apis.io/schemas/servicefusion/servicefusion-contact-list/)
+- [Customer](https://apis.io/schemas/servicefusion/servicefusion-customer/)
+- [CustomerInput](https://apis.io/schemas/servicefusion/servicefusion-customer-input/)
+- [CustomerList](https://apis.io/schemas/servicefusion/servicefusion-customer-list/)
+- [Estimate](https://apis.io/schemas/servicefusion/servicefusion-estimate/)
+- [EstimateInput](https://apis.io/schemas/servicefusion/servicefusion-estimate-input/)
+- [EstimateList](https://apis.io/schemas/servicefusion/servicefusion-estimate-list/)
+- [Invoice](https://apis.io/schemas/servicefusion/servicefusion-invoice/)
+- [InvoiceInput](https://apis.io/schemas/servicefusion/servicefusion-invoice-input/)
+- [InvoiceList](https://apis.io/schemas/servicefusion/servicefusion-invoice-list/)
+- [Job](https://apis.io/schemas/servicefusion/servicefusion-job/)
+- [JobInput](https://apis.io/schemas/servicefusion/servicefusion-job-input/)
+- [JobList](https://apis.io/schemas/servicefusion/servicefusion-job-list/)
+- [Payment](https://apis.io/schemas/servicefusion/servicefusion-payment/)
+- [PaymentInput](https://apis.io/schemas/servicefusion/servicefusion-payment-input/)
+- [PaymentList](https://apis.io/schemas/servicefusion/servicefusion-payment-list/)
+- [Tech](https://apis.io/schemas/servicefusion/servicefusion-tech/)
+- …and 1 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Servicefusion Context](https://apis.io/jsonld/servicefusion/servicefusion-context/)
 
 #### Collections (10)
 
@@ -109,36 +146,42 @@ Postman and Open Collection request collections.
 - [Service Fusion Open Calendar Tasks Products and Services API](https://apis.io/collections/servicefusion/open-servicefusion-products-and-services-api/)
 - [Service Fusion Open Calendar Tasks Techs and Users API](https://apis.io/collections/servicefusion/open-servicefusion-techs-and-users-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Service Fusion API Rules](https://apis.io/rules/servicefusion/servicefusion-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Servicefusion Authentication](https://apis.io/security/servicefusion/servicefusion-authentication/)
-- [Servicefusion Domain Security](https://apis.io/security/servicefusion/servicefusion-domain-security/)
+- [Service Fusion Authentication](https://apis.io/security/servicefusion/servicefusion-authentication/)
+- [Service Fusion Domain Security](https://apis.io/security/servicefusion/servicefusion-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Servicefusion Scopes](https://apis.io/scopes/servicefusion/servicefusion-scopes/)
+- [Service Fusion Scopes](https://apis.io/scopes/servicefusion/servicefusion-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Servicefusion Plans Pricing](https://apis.io/plans/servicefusion/servicefusion-plans-pricing/)
+- [Service Fusion Plans Pricing](https://apis.io/plans/servicefusion/servicefusion-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Servicefusion Rate Limits](https://apis.io/rate-limits/servicefusion/servicefusion-rate-limits/)
+- [Service Fusion Rate Limits](https://apis.io/rate-limits/servicefusion/servicefusion-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Servicefusion Finops](https://apis.io/finops/servicefusion/servicefusion-finops/)
+- [Service Fusion Finops](https://apis.io/finops/servicefusion/servicefusion-finops/)
 
 ## Where to find this API
 
@@ -146,22 +189,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.servicefusion.com)
 - [Documentation](https://docs.servicefusion.com/)
+- [Pricing](https://www.servicefusion.com/pricing)
+- [Sign up](https://referrals.servicefusion.com/v2/2/register)
+- [Support](https://www.servicefusion.com/support)
+- [Changelog](https://www.servicefusion.com/whats-new)
 - [Blog](https://www.servicefusion.com/blog/feed/)
+- [Privacy policy](https://www.servicefusion.com/privacy-policy)
+- [Status](https://status.servicefusion.com)
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 53.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 31.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,7 +220,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -184,8 +233,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/servicefusion/](https://apis.io/providers/servicefusion/).
 
